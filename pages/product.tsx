@@ -36,7 +36,7 @@ function ConsultationForm() {
     const controller = new AbortController();
     let buffer = "";
 
-    await fetchEventSource("/api", {
+    await fetchEventSource("/api/consultation", {
       signal: controller.signal,
       method: "POST",
       headers: {
@@ -151,7 +151,7 @@ function ConsultationForm() {
 
 export default function Product() {
   return (
-    <main className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-800">
+    <main className="min-h-screen bg-linear-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-800">
       {/* User Menu in Top Right */}
       <div className="absolute top-4 right-4">
         <UserButton showName={true} />
@@ -163,7 +163,7 @@ export default function Product() {
         fallback={
           <div className="container mx-auto px-4 py-12">
             <header className="text-center mb-12">
-              <h1 className="text-5xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent mb-4">
+              <h1 className="text-5xl font-bold bg-linear-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent mb-4">
                 Healthcare Professional Plan
               </h1>
               <p className="text-gray-600 dark:text-gray-400 text-lg mb-8">
